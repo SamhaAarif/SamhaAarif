@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there , I'm Samha👋
+🎓BSC Information Technology Undergraduate
+💻Aspiring Software Developer
+Interested in Artificial Intelligence and Data Science
 
-<!--
-**SamhaAarif/SamhaAarif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Currently pursuing my BSc in IT.
+- Learning programming and software development.
+- Interested in building real-world applications.
+- Exploring AI, Data Science and modern technologies.
 
-Here are some ideas to get you started:
+## Technologies I'm Learning
+- Python
+- Java
+- C#
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Strengthen my programming fundamentals.
+- Develop personal projects.
+- Improve my problem-solving skills.
+- Build my software development portfolio.
+---
+⭐*Learning , building, and growing one project at a time.*
